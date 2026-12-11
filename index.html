@@ -388,7 +388,7 @@
 
         <!-- Secondary Filters Row -->
         <div class="grid grid-cols-2 gap-2 text-xs">
-          <select id="profileFilter" class="bg-slate-50 dark:bg-slate-700 text-slate-700 dark:text-slate-200 px-2.5 py-1.5 rounded-xl border border-slate-200 dark:border-slate-600 focus:outline-none focus:ring-1 focus:ring-brand-500"><option value="all">Semua Kategori (5)</option><option value="RM-CTG">RM-CTG</option><option value="RM-DUS">RM-DUS</option><option value="RM">RM</option><option value="FG-CTG / SP">FG-CTG / SP</option><option value="FG-DRUM">FG-DRUM</option></select>
+          <select id="profileFilter" class="bg-slate-50 dark:bg-slate-700 text-slate-700 dark:text-slate-200 px-2.5 py-1.5 rounded-xl border border-slate-200 dark:border-slate-600 focus:outline-none focus:ring-1 focus:ring-brand-500"><option value="all">Semua Kategori (12)</option><option value="Sealant">Sealant</option><option value="Powertools">Powertools</option><option value="Handtools">Handtools</option><option value="Batu gurinda">Batu gurinda</option><option value="Kawat las">Kawat las</option><option value="Ared">Ared</option><option value="Accessories powertools">Accessories powertools</option><option value="Matabor">Matabor</option><option value="WD 40">WD 40</option><option value="ACP">ACP</option><option value="Baut Skrup">Baut Skrup</option><option value="Amplas">Amplas</option></select>
 
           <select id="sortSelect" class="bg-slate-50 dark:bg-slate-700 text-slate-700 dark:text-slate-200 px-2.5 py-1.5 rounded-xl border border-slate-200 dark:border-slate-600 focus:outline-none focus:ring-1 focus:ring-brand-500">
             <option value="id-asc">Urutkan: No. Urut (1-923)</option>
@@ -2709,28 +2709,7 @@
               Reset ke SO Full
             </button>
           </div>
-          <div id="soCategoryChecklistGroup" class="flex flex-wrap items-center gap-1 sm:gap-1.5 text-[10px] sm:text-[11px]">
-            <label data-cat-key="RM-CTG" class="so-cat-chk-label cursor-not-allowed opacity-85 select-none inline-flex items-center gap-1 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-lg sm:rounded-xl border font-bold transition border-sky-200 dark:border-sky-800/70 bg-sky-50/70 dark:bg-sky-950/40 text-sky-800 dark:text-sky-200" data-cat-key="RM-CTG" title="Pengaturan target kategori SO hanya dapat diubah oleh ANDRI">
-              <input type="checkbox" value="RM-CTG" class="so-cat-checkbox rounded text-sky-600 focus:ring-sky-500 w-3 h-3 sm:w-3.5 sm:h-3.5" disabled="">
-              <span>RM-CTG</span>
-            </label>
-            <label data-cat-key="RM-DUS" class="so-cat-chk-label cursor-not-allowed opacity-85 select-none inline-flex items-center gap-1 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-lg sm:rounded-xl border font-bold transition border-indigo-200 dark:border-indigo-800/70 bg-indigo-50/70 dark:bg-indigo-950/40 text-indigo-800 dark:text-indigo-200" data-cat-key="RM-DUS" title="Pengaturan target kategori SO hanya dapat diubah oleh ANDRI">
-              <input type="checkbox" value="RM-DUS" class="so-cat-checkbox rounded text-indigo-600 focus:ring-indigo-500 w-3 h-3 sm:w-3.5 sm:h-3.5" disabled="">
-              <span>RM-DUS</span>
-            </label>
-            <label data-cat-key="RM" class="so-cat-chk-label cursor-not-allowed opacity-85 select-none inline-flex items-center gap-1 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-lg sm:rounded-xl border font-bold transition border-amber-200 dark:border-amber-800/70 bg-amber-50/70 dark:bg-amber-950/40 text-amber-800 dark:text-amber-200" data-cat-key="RM" title="Pengaturan target kategori SO hanya dapat diubah oleh ANDRI">
-              <input type="checkbox" value="RM" class="so-cat-checkbox rounded text-amber-600 focus:ring-amber-500 w-3 h-3 sm:w-3.5 sm:h-3.5" disabled="">
-              <span>RM</span>
-            </label>
-            <label data-cat-key="FG-CTG / SP" class="so-cat-chk-label cursor-not-allowed opacity-85 select-none inline-flex items-center gap-1 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-lg sm:rounded-xl border font-bold transition border-emerald-200 dark:border-emerald-800/70 bg-emerald-50/70 dark:bg-emerald-950/40 text-emerald-800 dark:text-emerald-200" data-cat-key="FG-CTG / SP" title="Pengaturan target kategori SO hanya dapat diubah oleh ANDRI">
-              <input type="checkbox" value="FG-CTG / SP" class="so-cat-checkbox rounded text-emerald-600 focus:ring-emerald-500 w-3 h-3 sm:w-3.5 sm:h-3.5" disabled="">
-              <span>FG-CTG / SP</span>
-            </label>
-            <label data-cat-key="FG-DRUM" class="so-cat-chk-label cursor-not-allowed opacity-85 select-none inline-flex items-center gap-1 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-lg sm:rounded-xl border font-bold transition border-rose-200 dark:border-rose-800/70 bg-rose-50/70 dark:bg-rose-950/40 text-rose-800 dark:text-rose-200" data-cat-key="FG-DRUM" title="Pengaturan target kategori SO hanya dapat diubah oleh ANDRI">
-              <input type="checkbox" value="FG-DRUM" class="so-cat-checkbox rounded text-rose-600 focus:ring-rose-500 w-3 h-3 sm:w-3.5 sm:h-3.5" disabled="">
-              <span>FG-DRUM</span>
-            </label>
-          </div>
+          <div id="soCategoryChecklistGroup" class="flex flex-wrap items-center gap-1 sm:gap-1.5 text-[10px] sm:text-[11px]"><label data-cat-key="Sealant" class="so-cat-chk-label cursor-not-allowed opacity-85 select-none inline-flex items-center gap-1 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-lg sm:rounded-xl border font-bold transition border-sky-200 dark:border-sky-800/70 bg-sky-50/70 dark:bg-sky-950/40 text-sky-800 dark:text-sky-200" title="Pengaturan target kategori SO hanya dapat diubah oleh ANDRI"><input type="checkbox" value="Sealant" class="so-cat-checkbox rounded w-3 h-3 sm:w-3.5 sm:h-3.5" disabled=""><span>Sealant</span></label><label data-cat-key="Powertools" class="so-cat-chk-label cursor-not-allowed opacity-85 select-none inline-flex items-center gap-1 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-lg sm:rounded-xl border font-bold transition border-indigo-200 dark:border-indigo-800/70 bg-indigo-50/70 dark:bg-indigo-950/40 text-indigo-800 dark:text-indigo-200" title="Pengaturan target kategori SO hanya dapat diubah oleh ANDRI"><input type="checkbox" value="Powertools" class="so-cat-checkbox rounded w-3 h-3 sm:w-3.5 sm:h-3.5" disabled=""><span>Powertools</span></label><label data-cat-key="Handtools" class="so-cat-chk-label cursor-not-allowed opacity-85 select-none inline-flex items-center gap-1 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-lg sm:rounded-xl border font-bold transition border-amber-200 dark:border-amber-800/70 bg-amber-50/70 dark:bg-amber-950/40 text-amber-800 dark:text-amber-200" title="Pengaturan target kategori SO hanya dapat diubah oleh ANDRI"><input type="checkbox" value="Handtools" class="so-cat-checkbox rounded w-3 h-3 sm:w-3.5 sm:h-3.5" disabled=""><span>Handtools</span></label><label data-cat-key="Batu gurinda" class="so-cat-chk-label cursor-not-allowed opacity-85 select-none inline-flex items-center gap-1 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-lg sm:rounded-xl border font-bold transition border-rose-200 dark:border-rose-800/70 bg-rose-50/70 dark:bg-rose-950/40 text-rose-800 dark:text-rose-200" title="Pengaturan target kategori SO hanya dapat diubah oleh ANDRI"><input type="checkbox" value="Batu gurinda" class="so-cat-checkbox rounded w-3 h-3 sm:w-3.5 sm:h-3.5" disabled=""><span>Batu gurinda</span></label><label data-cat-key="Kawat las" class="so-cat-chk-label cursor-not-allowed opacity-85 select-none inline-flex items-center gap-1 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-lg sm:rounded-xl border font-bold transition border-emerald-200 dark:border-emerald-800/70 bg-emerald-50/70 dark:bg-emerald-950/40 text-emerald-800 dark:text-emerald-200" title="Pengaturan target kategori SO hanya dapat diubah oleh ANDRI"><input type="checkbox" value="Kawat las" class="so-cat-checkbox rounded w-3 h-3 sm:w-3.5 sm:h-3.5" disabled=""><span>Kawat las</span></label><label data-cat-key="Ared" class="so-cat-chk-label cursor-not-allowed opacity-85 select-none inline-flex items-center gap-1 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-lg sm:rounded-xl border font-bold transition border-purple-200 dark:border-purple-800/70 bg-purple-50/70 dark:bg-purple-950/40 text-purple-800 dark:text-purple-200" title="Pengaturan target kategori SO hanya dapat diubah oleh ANDRI"><input type="checkbox" value="Ared" class="so-cat-checkbox rounded w-3 h-3 sm:w-3.5 sm:h-3.5" disabled=""><span>Ared</span></label><label data-cat-key="Accessories powertools" class="so-cat-chk-label cursor-not-allowed opacity-85 select-none inline-flex items-center gap-1 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-lg sm:rounded-xl border font-bold transition border-teal-200 dark:border-teal-800/70 bg-teal-50/70 dark:bg-teal-950/40 text-teal-800 dark:text-teal-200" title="Pengaturan target kategori SO hanya dapat diubah oleh ANDRI"><input type="checkbox" value="Accessories powertools" class="so-cat-checkbox rounded w-3 h-3 sm:w-3.5 sm:h-3.5" disabled=""><span>Accessories powertools</span></label><label data-cat-key="Matabor" class="so-cat-chk-label cursor-not-allowed opacity-85 select-none inline-flex items-center gap-1 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-lg sm:rounded-xl border font-bold transition border-cyan-200 dark:border-cyan-800/70 bg-cyan-50/70 dark:bg-cyan-950/40 text-cyan-800 dark:text-cyan-200" title="Pengaturan target kategori SO hanya dapat diubah oleh ANDRI"><input type="checkbox" value="Matabor" class="so-cat-checkbox rounded w-3 h-3 sm:w-3.5 sm:h-3.5" disabled=""><span>Matabor</span></label><label data-cat-key="WD 40" class="so-cat-chk-label cursor-not-allowed opacity-85 select-none inline-flex items-center gap-1 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-lg sm:rounded-xl border font-bold transition border-blue-200 dark:border-blue-800/70 bg-blue-50/70 dark:bg-blue-950/40 text-blue-800 dark:text-blue-200" title="Pengaturan target kategori SO hanya dapat diubah oleh ANDRI"><input type="checkbox" value="WD 40" class="so-cat-checkbox rounded w-3 h-3 sm:w-3.5 sm:h-3.5" disabled=""><span>WD 40</span></label><label data-cat-key="ACP" class="so-cat-chk-label cursor-not-allowed opacity-85 select-none inline-flex items-center gap-1 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-lg sm:rounded-xl border font-bold transition border-amber-200 dark:border-amber-800/70 bg-amber-50/70 dark:bg-amber-950/40 text-amber-800 dark:text-amber-200" title="Pengaturan target kategori SO hanya dapat diubah oleh ANDRI"><input type="checkbox" value="ACP" class="so-cat-checkbox rounded w-3 h-3 sm:w-3.5 sm:h-3.5" disabled=""><span>ACP</span></label><label data-cat-key="Baut Skrup" class="so-cat-chk-label cursor-not-allowed opacity-85 select-none inline-flex items-center gap-1 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-lg sm:rounded-xl border font-bold transition border-slate-200 dark:border-slate-700 bg-slate-50/70 dark:bg-slate-900/40 text-slate-800 dark:text-slate-200" title="Pengaturan target kategori SO hanya dapat diubah oleh ANDRI"><input type="checkbox" value="Baut Skrup" class="so-cat-checkbox rounded w-3 h-3 sm:w-3.5 sm:h-3.5" disabled=""><span>Baut Skrup</span></label><label data-cat-key="Amplas" class="so-cat-chk-label cursor-not-allowed opacity-85 select-none inline-flex items-center gap-1 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-lg sm:rounded-xl border font-bold transition border-emerald-200 dark:border-emerald-800/70 bg-emerald-50/70 dark:bg-emerald-950/40 text-emerald-800 dark:text-emerald-200" title="Pengaturan target kategori SO hanya dapat diubah oleh ANDRI"><input type="checkbox" value="Amplas" class="so-cat-checkbox rounded w-3 h-3 sm:w-3.5 sm:h-3.5" disabled=""><span>Amplas</span></label></div>
         </div>
 
         <!-- Metric Grid Keseluruhan (Ringkas 2 Kolom di HP, 4 Kolom di Layar Lebar) -->
@@ -3208,7 +3187,7 @@
             </div>
             <div>
               <label class="text-[10px] font-bold text-slate-500 dark:text-slate-400 block mb-1">2. Kategori Barang</label>
-              <select id="compareCategorySelect" class="w-full px-2.5 py-1.5 rounded-lg bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-600 font-bold text-xs"><option value="ALL">Semua Kategori (6)</option><option value="RM-CTG">RM-CTG</option><option value="RM-DUS">RM-DUS</option><option value="FOIL">FOIL</option><option value="RM-DRUM">RM-DRUM</option><option value="GODIA">GODIA</option><option value="SEALANT">SEALANT</option><option value="ACP">ACP</option></select>
+              <select id="compareCategorySelect" class="w-full px-2.5 py-1.5 rounded-lg bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-600 font-bold text-xs"><option value="ALL">Semua Kategori (12)</option><option value="Sealant">Sealant</option><option value="Powertools">Powertools</option><option value="Handtools">Handtools</option><option value="Batu gurinda">Batu gurinda</option><option value="Kawat las">Kawat las</option><option value="Ared">Ared</option><option value="Accessories powertools">Accessories powertools</option><option value="Matabor">Matabor</option><option value="WD 40">WD 40</option><option value="ACP">ACP</option><option value="Baut Skrup">Baut Skrup</option><option value="Amplas">Amplas</option></select>
             </div>
             <div>
               <label class="text-[10px] font-bold text-slate-500 dark:text-slate-400 block mb-1">3. Periode Awal (Tgl SO 1)</label>
@@ -3605,7 +3584,7 @@
             </div>
             <!-- Baris Hapus Kategori Cepat -->
             <div class="flex items-center gap-1.5 pt-1 border-t border-slate-200/70 dark:border-slate-700/70">
-              <select id="catMgrDeleteTargetSelect" class="flex-1 px-2.5 py-1.5 rounded-xl bg-white dark:bg-slate-800 border border-rose-300 dark:border-rose-800 text-xs font-bold text-slate-800 dark:text-slate-100" title="Pilih kategori yang ingin dihapus"><option value="">-- Pilih Kategori untuk Dihapus --</option><option value="RM-CTG">RM-CTG (0 barang)</option><option value="RM-DUS">RM-DUS (4 barang)</option><option value="FOIL">FOIL (0 barang)</option><option value="RM-DRUM">RM-DRUM (0 barang)</option><option value="GODIA">GODIA (8 barang)</option><option value="SEALANT">SEALANT (158 barang)</option></select>
+              <select id="catMgrDeleteTargetSelect" class="flex-1 px-2.5 py-1.5 rounded-xl bg-white dark:bg-slate-800 border border-rose-300 dark:border-rose-800 text-xs font-bold text-slate-800 dark:text-slate-100" title="Pilih kategori yang ingin dihapus"><option value="">-- Pilih Kategori untuk Dihapus --</option><option value="Sealant">Sealant</option><option value="Powertools">Powertools</option><option value="Handtools">Handtools</option><option value="Batu gurinda">Batu gurinda</option><option value="Kawat las">Kawat las</option><option value="Ared">Ared</option><option value="Accessories powertools">Accessories powertools</option><option value="Matabor">Matabor</option><option value="WD 40">WD 40</option><option value="ACP">ACP</option><option value="Baut Skrup">Baut Skrup</option><option value="Amplas">Amplas</option></select>
               <button id="btnDeleteSelectedCategory" type="button" class="px-3 py-1.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-bold text-xs shrink-0 shadow-2xs transition active:scale-95 flex items-center gap-1" title="Hapus kategori terpilih &amp; pindahkan barangnya ke Acc">
                 <span>🗑️ Hapus Kategori</span>
               </button>
@@ -3650,7 +3629,7 @@
               <span id="catMgrSelectedCountBadge" class="px-2 py-0.5 rounded-full bg-indigo-600 text-white text-[10px] font-extrabold">0 dipilih</span>
             </div>
             <div class="flex items-center gap-1.5">
-              <select id="catMgrBulkTargetSelect" class="flex-1 px-3 py-2 rounded-xl bg-white dark:bg-slate-900 border border-indigo-300 dark:border-indigo-700 text-xs font-extrabold text-slate-800 dark:text-slate-100"><option value="RM-CTG">RM-CTG</option><option value="RM-DUS">RM-DUS</option><option value="FOIL">FOIL</option><option value="RM-DRUM">RM-DRUM</option><option value="GODIA">GODIA</option><option value="SEALANT">SEALANT</option><option value="ACP">ACP</option><option value="__ADD_NEW_CAT__">+ Tambah Kategori Baru...</option></select>
+              <select id="catMgrBulkTargetSelect" class="flex-1 px-3 py-2 rounded-xl bg-white dark:bg-slate-900 border border-indigo-300 dark:border-indigo-700 text-xs font-extrabold text-slate-800 dark:text-slate-100"><option value="Sealant">Sealant</option><option value="Powertools">Powertools</option><option value="Handtools">Handtools</option><option value="Batu gurinda">Batu gurinda</option><option value="Kawat las">Kawat las</option><option value="Ared">Ared</option><option value="Accessories powertools">Accessories powertools</option><option value="Matabor">Matabor</option><option value="WD 40">WD 40</option><option value="ACP">ACP</option><option value="Baut Skrup">Baut Skrup</option><option value="Amplas">Amplas</option><option value="__ADD_NEW_CAT__">+ Tambah Kategori Baru...</option></select>
               <button id="btnApplyBulkCategory" type="button" class="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs shrink-0 shadow-xs transition active:scale-95">
                 Terapkan ke Terpilih
               </button>
@@ -3664,7 +3643,7 @@
             <input id="catMgrSearchInput" type="text" placeholder="Cari nama barang, kode, grade, atau tipe..." class="w-full pl-3 pr-8 py-2 text-xs bg-slate-50 dark:bg-slate-700 rounded-xl border border-slate-200 dark:border-slate-600 text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500">
           </div>
           <div class="flex items-center gap-2">
-            <select id="catMgrFilterCategory" class="px-3 py-2 text-xs font-bold bg-slate-50 dark:bg-slate-700 rounded-xl border border-slate-200 dark:border-slate-600 text-slate-700 dark:text-slate-200"><option value="ALL">Semua Kategori (6)</option><option value="RM-CTG">RM-CTG</option><option value="RM-DUS">RM-DUS</option><option value="FOIL">FOIL</option><option value="RM-DRUM">RM-DRUM</option><option value="GODIA">GODIA</option><option value="SEALANT">SEALANT</option><option value="ACP">ACP</option><option value="UNSET">ACC</option></select>
+            <select id="catMgrFilterCategory" class="px-3 py-2 text-xs font-bold bg-slate-50 dark:bg-slate-700 rounded-xl border border-slate-200 dark:border-slate-600 text-slate-700 dark:text-slate-200"><option value="ALL">Semua Kategori (12)</option><option value="Sealant">Sealant</option><option value="Powertools">Powertools</option><option value="Handtools">Handtools</option><option value="Batu gurinda">Batu gurinda</option><option value="Kawat las">Kawat las</option><option value="Ared">Ared</option><option value="Accessories powertools">Accessories powertools</option><option value="Matabor">Matabor</option><option value="WD 40">WD 40</option><option value="ACP">ACP</option><option value="Baut Skrup">Baut Skrup</option><option value="Amplas">Amplas</option><option value="UNSET">ACC</option></select>
             <span id="catMgrFilteredCountText" class="text-[11px] font-semibold text-slate-500 dark:text-slate-400 shrink-0">0 barang</span>
           </div>
         </div>
@@ -3705,7 +3684,7 @@
           <div class="flex items-center gap-1.5">
             <span id="modalItemNo" class="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-700 text-[10px] font-bold text-slate-600 dark:text-slate-300">#0</span>
             <span id="modalItemCat" class="px-1.5 py-0.5 rounded bg-blue-50 dark:bg-blue-900/40 text-[10px] font-semibold text-brand-600 dark:text-blue-300">ROOFTOP</span>
-            <select id="modalItemCatSelect" class="hidden px-2 py-0.5 rounded bg-indigo-50 dark:bg-indigo-950/60 border border-indigo-300 dark:border-indigo-700 text-[10px] font-extrabold text-indigo-800 dark:text-indigo-200 cursor-pointer focus:outline-none focus:ring-1 focus:ring-indigo-500" title="Ubah Kategori Barang (ANDRI &amp; ESTI)"><option value="RM-CTG">RM-CTG</option><option value="RM-DUS">RM-DUS</option><option value="FOIL">FOIL</option><option value="RM-DRUM">RM-DRUM</option><option value="GODIA">GODIA</option><option value="SEALANT">SEALANT</option><option value="ACP">ACP</option><option value="__ADD_NEW_CAT__">+ Tambah Kategori Baru...</option></select>
+            <select id="modalItemCatSelect" class="hidden px-2 py-0.5 rounded bg-indigo-50 dark:bg-indigo-950/60 border border-indigo-300 dark:border-indigo-700 text-[10px] font-extrabold text-indigo-800 dark:text-indigo-200 cursor-pointer focus:outline-none focus:ring-1 focus:ring-indigo-500" title="Ubah Kategori Barang (ANDRI &amp; ESTI)"><option value="Sealant">Sealant</option><option value="Powertools">Powertools</option><option value="Handtools">Handtools</option><option value="Batu gurinda">Batu gurinda</option><option value="Kawat las">Kawat las</option><option value="Ared">Ared</option><option value="Accessories powertools">Accessories powertools</option><option value="Matabor">Matabor</option><option value="WD 40">WD 40</option><option value="ACP">ACP</option><option value="Baut Skrup">Baut Skrup</option><option value="Amplas">Amplas</option><option value="__ADD_NEW_CAT__">+ Tambah Kategori Baru...</option></select>
           </div>
           <h3 id="modalItemName" class="font-bold text-sm text-slate-900 dark:text-white truncate mt-0.5">Nama Barang</h3>
         </div>
@@ -4032,7 +4011,7 @@
         <div class="grid grid-cols-2 gap-2">
           <div>
             <label class="font-bold block mb-1">Kategori Simpan</label>
-            <select id="newPropCat" class="w-full px-2.5 py-2 bg-slate-50 dark:bg-slate-900 rounded-xl border border-slate-300 dark:border-slate-600 text-xs font-semibold"><option value="RM-CTG">RM-CTG</option><option value="RM-DUS">RM-DUS</option><option value="FOIL">FOIL</option><option value="RM-DRUM">RM-DRUM</option><option value="GODIA">GODIA</option><option value="SEALANT">SEALANT</option><option value="ACP">ACP</option></select>
+            <select id="newPropCat" class="w-full px-2.5 py-2 bg-slate-50 dark:bg-slate-900 rounded-xl border border-slate-300 dark:border-slate-600 text-xs font-semibold"><option value="Sealant">Sealant</option><option value="Powertools">Powertools</option><option value="Handtools">Handtools</option><option value="Batu gurinda">Batu gurinda</option><option value="Kawat las">Kawat las</option><option value="Ared">Ared</option><option value="Accessories powertools">Accessories powertools</option><option value="Matabor">Matabor</option><option value="WD 40">WD 40</option><option value="ACP">ACP</option><option value="Baut Skrup">Baut Skrup</option><option value="Amplas">Amplas</option></select>
           </div>
           <div>
             <label class="font-bold block mb-1">Batch Number (Opsional)</label>
@@ -4902,6 +4881,31 @@
     // ==========================================================
     const MAIN_ITEM_CATEGORIES = ['RM-CTG', 'RM-DUS', 'RM', 'FG-CTG / SP', 'FG-DRUM'];
     const FG_DRUM_NAME_CODES = ['KXE', 'KTN', 'KNR', 'KCT', 'KNZ'];
+
+    function normalizeCanonicalMfgCategory(rawCat) {
+      const c = String(rawCat || '').replace(/[\s\u00A0]+/g, ' ').trim();
+      if (!c) return '';
+      if (typeof matchCanonicalCategory_ === 'function') {
+        const m = matchCanonicalCategory_(c);
+        if (m) return m;
+      }
+      const up = c.toUpperCase();
+      const map12 = {
+        'SEALANT': 'Sealant', 'SILIKON': 'Sealant', 'SILICON': 'Sealant', 'SEALENT': 'Sealant', 'GLAZING': 'Sealant',
+        'POWERTOOLS': 'Powertools', 'POWER TOOLS': 'Powertools', 'PWT': 'Powertools', 'PWRTLS': 'Powertools',
+        'HANDTOOLS': 'Handtools', 'HAND TOOLS': 'Handtools', 'HTL': 'Handtools', 'ACC': 'Handtools', 'RM': 'Handtools',
+        'BATU GURINDA': 'Batu gurinda', 'BGRD': 'Batu gurinda', 'CUTTING WHEEL': 'Batu gurinda', 'GRINDING WHEEL': 'Batu gurinda',
+        'KAWAT LAS': 'Kawat las', 'KWL': 'Kawat las',
+        'ARED': 'Ared',
+        'ACCESSORIES POWERTOOLS': 'Accessories powertools', 'ACCESSORIES POWER TOOLS': 'Accessories powertools', 'SPT': 'Accessories powertools',
+        'MATABOR': 'Matabor', 'MATA BOR': 'Matabor', 'MB': 'Matabor', 'MBBS': 'Matabor',
+        'WD 40': 'WD 40', 'WD40': 'WD 40', 'WD-40': 'WD 40',
+        'ACP': 'ACP', 'ALUSHARK': 'ACP', 'ALLUSHARK': 'ACP', 'ALUMAX': 'ACP', 'ALUPRIMA': 'ACP',
+        'BAUT SKRUP': 'Baut Skrup', 'BAUT': 'Baut Skrup', 'SKRUP': 'Baut Skrup', 'PKB': 'Baut Skrup', 'PKK': 'Baut Skrup', 'PKS': 'Baut Skrup',
+        'AMPLAS': 'Amplas', 'AMP': 'Amplas', 'FLAP DISC': 'Amplas'
+      };
+      return map12[up] || c;
+    }
 
     function normalizeIcmCategory(rawCat) {
       const c = String(rawCat || '').replace(/[\s ]+/g, ' ').trim().toUpperCase();
@@ -8451,9 +8455,9 @@
     // ==========================================
     const SO_SUMMARY_CATEGORIES = [
       {
-        key: 'RM-CTG',
-        label: 'RM-CTG',
-        subtitle: 'Nama diawali CTG',
+        key: 'Sealant',
+        label: 'Sealant',
+        subtitle: 'Silikon, Sealant & Glazing',
         cardCls: 'bg-sky-50/90 dark:bg-sky-950/45 border-sky-300/90 dark:border-sky-800/80',
         headerCls: 'bg-sky-600 text-white',
         accentText: 'text-sky-800 dark:text-sky-200',
@@ -8462,9 +8466,9 @@
         isSealant: false
       },
       {
-        key: 'RM-DUS',
-        label: 'RM-DUS',
-        subtitle: 'Nama diawali DUS',
+        key: 'Powertools',
+        label: 'Powertools',
+        subtitle: 'Mesin, Cordless & Travo Las',
         cardCls: 'bg-indigo-50/90 dark:bg-indigo-950/45 border-indigo-300/90 dark:border-indigo-800/80',
         headerCls: 'bg-indigo-600 text-white',
         accentText: 'text-indigo-800 dark:text-indigo-200',
@@ -8473,9 +8477,9 @@
         isSealant: false
       },
       {
-        key: 'RM',
-        label: 'RM',
-        subtitle: 'Raw Material lainnya',
+        key: 'Handtools',
+        label: 'Handtools',
+        subtitle: 'Perkakas Tangan Umum',
         cardCls: 'bg-amber-50/90 dark:bg-amber-950/45 border-amber-300/90 dark:border-amber-800/80',
         headerCls: 'bg-amber-600 text-white',
         accentText: 'text-amber-800 dark:text-amber-200',
@@ -8484,25 +8488,102 @@
         isSealant: false
       },
       {
-        key: 'FG-CTG / SP',
-        label: 'FG-CTG / SP',
-        subtitle: 'Sealant • 24 CTG = 1 Dus • 12 SP/SSG = 1 Dus',
-        cardCls: 'bg-emerald-50/90 dark:bg-emerald-950/45 border-emerald-300/90 dark:border-emerald-800/80',
-        headerCls: 'bg-emerald-600 text-white',
-        accentText: 'text-emerald-800 dark:text-emerald-200',
-        chkActiveCls: 'border-emerald-500 bg-emerald-600 text-white shadow-xs',
-        chkInactiveCls: 'border-emerald-200 dark:border-emerald-800/70 bg-emerald-50/70 dark:bg-emerald-950/40 text-emerald-800 dark:text-emerald-200',
-        isSealant: true
-      },
-      {
-        key: 'FG-DRUM',
-        label: 'FG-DRUM',
-        subtitle: 'KXE / KTN / KNR / KCT / KNZ',
+        key: 'Batu gurinda',
+        label: 'Batu gurinda',
+        subtitle: 'Cutting, Grinding & Diamond',
         cardCls: 'bg-rose-50/90 dark:bg-rose-950/45 border-rose-300/90 dark:border-rose-800/80',
         headerCls: 'bg-rose-600 text-white',
         accentText: 'text-rose-800 dark:text-rose-200',
         chkActiveCls: 'border-rose-500 bg-rose-600 text-white shadow-xs',
         chkInactiveCls: 'border-rose-200 dark:border-rose-800/70 bg-rose-50/70 dark:bg-rose-950/40 text-rose-800 dark:text-rose-200',
+        isSealant: false
+      },
+      {
+        key: 'Kawat las',
+        label: 'Kawat las',
+        subtitle: 'Elektroda, MIG/TIG & Solder',
+        cardCls: 'bg-emerald-50/90 dark:bg-emerald-950/45 border-emerald-300/90 dark:border-emerald-800/80',
+        headerCls: 'bg-emerald-600 text-white',
+        accentText: 'text-emerald-800 dark:text-emerald-200',
+        chkActiveCls: 'border-emerald-500 bg-emerald-600 text-white shadow-xs',
+        chkInactiveCls: 'border-emerald-200 dark:border-emerald-800/70 bg-emerald-50/70 dark:bg-emerald-950/40 text-emerald-800 dark:text-emerald-200',
+        isSealant: false
+      },
+      {
+        key: 'Ared',
+        label: 'Ared',
+        subtitle: 'Produk / Kode Ared',
+        cardCls: 'bg-purple-50/90 dark:bg-purple-950/45 border-purple-300/90 dark:border-purple-800/80',
+        headerCls: 'bg-purple-600 text-white',
+        accentText: 'text-purple-800 dark:text-purple-200',
+        chkActiveCls: 'border-purple-500 bg-purple-600 text-white shadow-xs',
+        chkInactiveCls: 'border-purple-200 dark:border-purple-800/70 bg-purple-50/70 dark:bg-purple-950/40 text-purple-800 dark:text-purple-200',
+        isSealant: false
+      },
+      {
+        key: 'Accessories powertools',
+        label: 'Accessories powertools',
+        subtitle: 'Mata Gergaji, Brush & Part',
+        cardCls: 'bg-teal-50/90 dark:bg-teal-950/45 border-teal-300/90 dark:border-teal-800/80',
+        headerCls: 'bg-teal-600 text-white',
+        accentText: 'text-teal-800 dark:text-teal-200',
+        chkActiveCls: 'border-teal-500 bg-teal-600 text-white shadow-xs',
+        chkInactiveCls: 'border-teal-200 dark:border-teal-800/70 bg-teal-50/70 dark:bg-teal-950/40 text-teal-800 dark:text-teal-200',
+        isSealant: false
+      },
+      {
+        key: 'Matabor',
+        label: 'Matabor',
+        subtitle: 'Drill Bit, SDS, Hole Saw & Chisel',
+        cardCls: 'bg-cyan-50/90 dark:bg-cyan-950/45 border-cyan-300/90 dark:border-cyan-800/80',
+        headerCls: 'bg-cyan-600 text-white',
+        accentText: 'text-cyan-800 dark:text-cyan-200',
+        chkActiveCls: 'border-cyan-500 bg-cyan-600 text-white shadow-xs',
+        chkInactiveCls: 'border-cyan-200 dark:border-cyan-800/70 bg-cyan-50/70 dark:bg-cyan-950/40 text-cyan-800 dark:text-cyan-200',
+        isSealant: false
+      },
+      {
+        key: 'WD 40',
+        label: 'WD 40',
+        subtitle: 'Pelumas & Cairan WD-40',
+        cardCls: 'bg-blue-50/90 dark:bg-blue-950/45 border-blue-300/90 dark:border-blue-800/80',
+        headerCls: 'bg-blue-600 text-white',
+        accentText: 'text-blue-800 dark:text-blue-200',
+        chkActiveCls: 'border-blue-500 bg-blue-600 text-white shadow-xs',
+        chkInactiveCls: 'border-blue-200 dark:border-blue-800/70 bg-blue-50/70 dark:bg-blue-950/40 text-blue-800 dark:text-blue-200',
+        isSealant: false
+      },
+      {
+        key: 'ACP',
+        label: 'ACP',
+        subtitle: 'ACP, Alushark, Alumax & Aluprima',
+        cardCls: 'bg-amber-50/90 dark:bg-amber-950/45 border-amber-300/90 dark:border-amber-800/80',
+        headerCls: 'bg-amber-700 text-white',
+        accentText: 'text-amber-800 dark:text-amber-200',
+        chkActiveCls: 'border-amber-600 bg-amber-700 text-white shadow-xs',
+        chkInactiveCls: 'border-amber-200 dark:border-amber-800/70 bg-amber-50/70 dark:bg-amber-950/40 text-amber-800 dark:text-amber-200',
+        isSealant: false
+      },
+      {
+        key: 'Baut Skrup',
+        label: 'Baut Skrup',
+        subtitle: 'Skrup, Baut, Mur, Dinabolt & Paku',
+        cardCls: 'bg-slate-100/90 dark:bg-slate-800/80 border-slate-300/90 dark:border-slate-600/80',
+        headerCls: 'bg-slate-700 text-white',
+        accentText: 'text-slate-800 dark:text-slate-200',
+        chkActiveCls: 'border-slate-600 bg-slate-700 text-white shadow-xs',
+        chkInactiveCls: 'border-slate-200 dark:border-slate-700 bg-slate-50/70 dark:bg-slate-900/40 text-slate-800 dark:text-slate-200',
+        isSealant: false
+      },
+      {
+        key: 'Amplas',
+        label: 'Amplas',
+        subtitle: 'Flap Disc, Fiber Disc & Sponge',
+        cardCls: 'bg-emerald-50/90 dark:bg-emerald-950/45 border-emerald-300/90 dark:border-emerald-800/80',
+        headerCls: 'bg-emerald-700 text-white',
+        accentText: 'text-emerald-800 dark:text-emerald-200',
+        chkActiveCls: 'border-emerald-600 bg-emerald-700 text-white shadow-xs',
+        chkInactiveCls: 'border-emerald-200 dark:border-emerald-800/70 bg-emerald-50/70 dark:bg-emerald-950/40 text-emerald-800 dark:text-emerald-200',
         isSealant: false
       }
     ];
@@ -8568,8 +8649,7 @@
     }
 
     function normalizeSummaryCategoryKey(rawCat) {
-      // Hasil selalu salah satu dari: RM-CTG, RM-DUS, RM, FG-CTG / SP, FG-DRUM
-      return normalizeIcmCategory(rawCat) || 'RM';
+      return normalizeCanonicalMfgCategory(rawCat) || 'Handtools';
     }
 
     function isExcludedNonSoItem(item) {
@@ -9233,11 +9313,18 @@
     // REKAPITULASI VIEW RENDERING
     // ==========================================
     const PROFILE_CATEGORIES = [
-      { key: 'RM-CTG', label: 'RM-CTG (Nama diawali CTG)', match: item => normalizeIcmCategory(item.cat) === 'RM-CTG' },
-      { key: 'RM-DUS', label: 'RM-DUS (Nama diawali DUS)', match: item => normalizeIcmCategory(item.cat) === 'RM-DUS' },
-      { key: 'RM', label: 'RM (Raw Material lainnya)', match: item => normalizeIcmCategory(item.cat) === 'RM' },
-      { key: 'FG-CTG / SP', label: 'FG-CTG / SP (24 CTG / 12 SP-SSG = 1 Dus)', match: item => normalizeIcmCategory(item.cat) === 'FG-CTG / SP' },
-      { key: 'FG-DRUM', label: 'FG-DRUM (KXE / KTN / KNR / KCT / KNZ)', match: item => normalizeIcmCategory(item.cat) === 'FG-DRUM' }
+      { key: 'Sealant', label: 'Sealant', match: item => normalizeCanonicalMfgCategory(item.cat) === 'Sealant' },
+      { key: 'Powertools', label: 'Powertools', match: item => normalizeCanonicalMfgCategory(item.cat) === 'Powertools' },
+      { key: 'Handtools', label: 'Handtools', match: item => normalizeCanonicalMfgCategory(item.cat) === 'Handtools' },
+      { key: 'Batu gurinda', label: 'Batu gurinda', match: item => normalizeCanonicalMfgCategory(item.cat) === 'Batu gurinda' },
+      { key: 'Kawat las', label: 'Kawat las', match: item => normalizeCanonicalMfgCategory(item.cat) === 'Kawat las' },
+      { key: 'Ared', label: 'Ared', match: item => normalizeCanonicalMfgCategory(item.cat) === 'Ared' },
+      { key: 'Accessories powertools', label: 'Accessories powertools', match: item => normalizeCanonicalMfgCategory(item.cat) === 'Accessories powertools' },
+      { key: 'Matabor', label: 'Matabor', match: item => normalizeCanonicalMfgCategory(item.cat) === 'Matabor' },
+      { key: 'WD 40', label: 'WD 40', match: item => normalizeCanonicalMfgCategory(item.cat) === 'WD 40' },
+      { key: 'ACP', label: 'ACP', match: item => normalizeCanonicalMfgCategory(item.cat) === 'ACP' },
+      { key: 'Baut Skrup', label: 'Baut Skrup', match: item => normalizeCanonicalMfgCategory(item.cat) === 'Baut Skrup' },
+      { key: 'Amplas', label: 'Amplas', match: item => normalizeCanonicalMfgCategory(item.cat) === 'Amplas' }
     ];
 
     function getFilteredChronologicalUserHistory() {
@@ -11131,18 +11218,14 @@
       let countedTotalItems = 0, matchItems = 0, plusItems = 0, minusItems = 0, pendingActiveItems = 0, notCountedTotalItems = 0;
       let totalPlusQty = 0, totalMinusQty = 0;
 
-      const dashCatOrder = ['RM-CTG', 'RM-DUS', 'RM', 'FG-CTG / SP', 'FG-DRUM'];
+      const dashCatOrder = ['Sealant', 'Powertools', 'Handtools', 'Batu gurinda', 'Kawat las', 'Ared', 'Accessories powertools', 'Matabor', 'WD 40', 'ACP', 'Baut Skrup', 'Amplas'];
       const mkDashStat = (key) => ({
         key, label: key, totalItems: 0, countedItems: 0, matchItems: 0,
         sysQty: 0, soQty: 0, uncountedSysQty: 0, rejectNotesCount: 0
       });
       const dashCatStats = {};
       dashCatOrder.forEach(k => { dashCatStats[k] = mkDashStat(k); });
-      Object.assign(dashCatStats['FG-CTG / SP'], {
-        sysDus: 0, soDus: 0,
-        ctg: { sysQty: 0, soQty: 0, sysDus: 0, soDus: 0 },
-        sp: { sysQty: 0, soQty: 0, sysDus: 0, soDus: 0 }
-      });
+
 
       const isRejectNote = (txt) => /reject|rusak|expired|exp/i.test(String(txt || ''));
 
