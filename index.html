@@ -14733,31 +14733,42 @@
             });
 
             // 2) Jika di Sheet angka user sudah dihapus/kosong, selaraskan log agar tidak memunculkan angka lama
-            Object.keys(userLogs).forEach(uKey => {
-              const latest = (userLogs[uKey] || []).find(l => l.id === it.id);
-              if (latest && latest.finalUserQty !== null && latest.finalUserQty !== undefined) {
-                if (sheetCounts[uKey] === undefined || sheetCounts[uKey] === null) {
-                  // Hanya tandai dihapus jika Sheet memang mengembalikan userCounts/countQty null
-                  if (it.countQty === null || Object.keys(sheetCounts).length > 0) {
-                    userLogs[uKey].unshift({
-                      user: uKey,
-                      division: '',
-                      id: it.id,
-                      name: it.name,
-                      mode: 'replace',
-                      inputQty: 0,
-                      finalUserQty: null,
-                      totalQty: it.countQty,
-                      loc: it.loc || '',
-                      ket: it.ket || '',
-                      timestamp: Date.now(),
-                      time: it.updatedAt || 'Dihapus di GSheet'
-                    });
-                    logChanged = true;
+            // PENCEGAHAN: Jangan pernah menyisipkan log sintetis 'Dihapus' bila item punya antrean/hitugan lokal aktif
+            // atau bila ada log server yang lebih baru setelah input user.
+            if (!pendingOfflineIds.has(Number(it.id))) {
+              Object.keys(userLogs).forEach(uKey => {
+                const uList = Array.isArray(userLogs[uKey]) ? userLogs[uKey] : [];
+                const latest = uList.find(l => l.id === it.id);
+                if (latest && latest.finalUserQty !== null && latest.finalUserQty !== undefined) {
+                  const localUserVal = it.userCounts && it.userCounts[uKey];
+                  const hasActiveLocalVal = localUserVal !== undefined && localUserVal !== null && !isNaN(Number(localUserVal));
+                  if (!hasActiveLocalVal && (sheetCounts[uKey] === undefined || sheetCounts[uKey] === null)) {
+                    const alreadyHasDeleteAfterLatest = uList.some(l =>
+                      l.id === it.id &&
+                      (l.finalUserQty === null || l.finalUserQty === undefined) &&
+                      (Number(l.timestamp) || 0) >= (Number(latest.timestamp) || 0)
+                    );
+                    if (!alreadyHasDeleteAfterLatest && it.countQty === null) {
+                      userLogs[uKey].unshift({
+                        user: uKey,
+                        division: '',
+                        id: it.id,
+                        name: it.name,
+                        mode: 'replace',
+                        inputQty: 0,
+                        finalUserQty: null,
+                        totalQty: it.countQty,
+                        loc: it.loc || '',
+                        ket: it.ket || '',
+                        timestamp: (Number(latest.timestamp) || Date.now()) + 1000,
+                        time: it.updatedAt || 'Dihapus di GSheet'
+                      });
+                      logChanged = true;
+                    }
                   }
                 }
-              }
-            });
+              });
+            }
           });
 
           if (logChanged) {
@@ -14826,10 +14837,21 @@
           if (json.updatedAt !== undefined) local.updatedAt = json.updatedAt;
           if (json.userColumn) {
             local.userCounts = local.userCounts || {};
+            const uColKey = String(json.userColumn).trim().toUpperCase();
             if (json.userValue === '' || json.userValue === null || json.userValue === undefined) {
-              delete local.userCounts[json.userColumn];
+              delete local.userCounts[uColKey];
             } else {
-              local.userCounts[json.userColumn] = Number(json.userValue);
+              local.userCounts[uColKey] = Number(json.userValue);
+            }
+            if (Array.isArray(userLogs[uColKey])) {
+              const targetLog = userLogs[uColKey].find(l => Number(l.id) === Number(json.id));
+              if (targetLog) {
+                targetLog.finalUserQty = (json.userValue === '' || json.userValue === null || json.userValue === undefined) ? null : Number(json.userValue);
+                if (json.countQty !== undefined) {
+                  targetLog.totalQty = json.countQty === '' ? null : Number(json.countQty);
+                }
+                saveUserLogs();
+              }
             }
           }
           saveToStorage();
@@ -14908,6 +14930,25 @@
             fetchOnlineUserAccessConfig(false);
           }
           if (!fromQueue && !isPermanentReject) {
+            // Coba kirim ulang 1 kali setelah jeda singkat sebelum masuk antrean
+            await new Promise(r => setTimeout(r, 1200));
+            try {
+              const retryRes = await fetch(syncConfig.url, {
+                method: 'POST',
+                redirect: 'follow',
+                headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+                body: JSON.stringify(enrichedPayload)
+              });
+              const retryJson = await retryRes.json();
+              if (retryJson && retryJson.status === 'ok') {
+                removePendingQueueItemByTxId(targetBranch, clientTxId);
+                applyServerPushResponseToLocal(retryJson, targetBranch);
+                const timeNow = new Date().toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' });
+                updateSyncStatusUI('synced', 'Sync ' + timeNow);
+                updateOfflineQueueBadgeUI();
+                return true;
+              }
+            } catch (_) {}
             enqueueOfflineSyncItem(targetBranch, enrichedPayload);
           }
           updateSyncStatusUI('error');
